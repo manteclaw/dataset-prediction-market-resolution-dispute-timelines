@@ -1,0 +1,68 @@
+{
+  "manifest_version": "1.0",
+  "slug": "prediction-market-resolution-dispute-timelines",
+  "title": "Synthetic Prediction Market Resolution Dispute Timelines Dataset",
+  "dataset_version": "1.0.0",
+  "generated_date": "2027-01-01",
+  "supersedes": null,
+  "data_kind": "simulated",
+  "synthetic": true,
+  "generator": {
+    "script": "generate.py",
+    "seed": 202701011,
+    "formulas": "README.md (Generator section)",
+    "reproducible": true
+  },
+  "rows": {
+    "full": 1800,
+    "sample": 25
+  },
+  "schema": [
+    "id",
+    "market_category",
+    "resolution_source_type",
+    "dispute_window_hours",
+    "evidence_items_count",
+    "voter_count",
+    "stake_at_risk_usd_k",
+    "initial_outcome_confidence_pct",
+    "dispute_filed",
+    "dispute_duration_hours",
+    "overturn_probability_pct",
+    "final_outcome_flipped",
+    "payout_delay_hours",
+    "synthetic"
+  ],
+  "exclusions": [
+    "No real prediction markets, voters, events, or outcomes",
+    "all rows simulated"
+  ],
+  "files": [
+    {
+      "path": "prediction-market-resolution-dispute-timelines.csv",
+      "sha256": "3858cdedde7a4a7125e60ca7c2a8669cab72f4eaf07e5c0c75c6a68760271868",
+      "bytes": 145363
+    },
+    {
+      "path": "prediction-market-resolution-dispute-timelines.json",
+      "sha256": "9f6297c90746e808428fd8920917fce3d5c8dfb5e899190ce6666cd96f09da8a",
+      "bytes": 780505
+    },
+    {
+      "path": "sample/prediction-market-resolution-dispute-timelines-sample.csv",
+      "sha256": "c0c418570600e8a245c29f3fae6b39da389dcaa22f7e55aa9509108214fab042",
+      "bytes": 2261
+    },
+    {
+      "path": "sample/prediction-market-resolution-dispute-timelines-sample.json",
+      "sha256": "1be0ead963539befc39e5cca9001dbed9d538f65e220209eb626d05c1c4360cc",
+      "bytes": 10828
+    },
+    {
+      "path": "README.md",
+      "sha256": "57671be6bc064c39c9b6139552ebce17f661edf313754156f151653101fcfd73",
+      "bytes": 2974
+    }
+  ],
+  "honesty": "Simulated/modeled data from the seeded generator above; not observations of any real market, wallet, or user."
+}
